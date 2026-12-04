@@ -1,1 +1,0 @@
-import{i as e,t}from"./jsx-runtime-Cx0BB4qO.js";import{n,y as r}from"./pages-DXMrihIQ.js";var i=e(r(),1),a=t(),o=document.getElementById(`root`),s=(0,a.jsx)(n,{path:location.pathname});o.hasChildNodes()?(0,i.hydrateRoot)(o,s):(0,i.createRoot)(o).render(s);
